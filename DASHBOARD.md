@@ -1,10 +1,22 @@
 # NYC ASP Tracker
 
-Updated: 2026-12-05T05:58:07.399828+00:00
+Checked: 2026-12-05T05:58:30.640927+00:00
 
-**Scheduled suspensions only. Emergency coverage is not verified.**
+**NYC311 live source: ok** | DOT calendar: ok
 
-| Date (New York) | Scheduled reason |
+API coverage: 2026-12-05 through 2026-12-19 (inclusive).
+
+Regular Sundays are not suspension alerts. Newly announced changes may take time to appear.
+
+## Confirmed suspensions (NYC311)
+
+| Date | Type | Official details |
+| --- | --- | --- |
+| 2026-12-08 | scheduled | Alternate side parking is suspended for Immaculate Conception. Meters are in effect. |
+
+## Upcoming DOT scheduled dates (annual calendar)
+
+| Date | Reason |
 | --- | --- |
 | 2026-12-08 | Immaculate Conception |
 | 2026-12-25 | Christmas Day |
@@ -27,4 +39,4 @@ Updated: 2026-12-05T05:58:07.399828+00:00
 | 2027-04-23 | Passover |
 | 2027-04-28 | Passover (7th Day) |
 
-[Official NYC DOT schedule](https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml)
+[NYC DOT](https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml) · [NYC311](https://portal.311.nyc.gov/article/?kanumber=KA-01011)
