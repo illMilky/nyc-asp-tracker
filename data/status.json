@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T05:57:59.079039+00:00",
+  "checked_at": "2026-12-05T05:58:07.399828+00:00",
   "local_date": "2026-12-05",
   "schedule_health": "ok",
   "schedule_years": [
@@ -20,7 +20,7 @@
   "nyc311_probe": {
     "health": "reachable",
     "source_url": "https://portal.311.nyc.gov/home-cal/",
-    "source_timestamp_raw": "12/5/2026 5:57:59 AM",
+    "source_timestamp_raw": "12/5/2026 5:58:07 AM",
     "raw_status": "",
     "raw_message": "",
     "interpreted": false
