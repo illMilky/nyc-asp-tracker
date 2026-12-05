@@ -1,27 +1,37 @@
 # NYC ASP Tracker
 
-Automated tracker for scheduled and emergency NYC Alternate Side Parking (ASP) suspensions, using official municipal data sources and reusable JSON feeds.
+Automated tracker for scheduled and unscheduled NYC Alternate Side Parking (ASP) suspensions, using official municipal sources and reusable public JSON.
 
 ## Scope
 
-- Official NYC DOT holiday suspensions; current and next year when published.
-- Emergency ASP coverage only after a live source has been validated. No weather predictions or unrelated alerts.
-- All calendar dates use America/New_York.
+- NYC DOT annual holiday calendar (current and next year when published).
+- NYC311 official calendar API for confirmed daily status and suspension exceptions, including snow suspensions.
+- Today through 14 days ahead, inclusive. Normal Sundays are not suspension alerts.
+- No weather predictions or unrelated service alerts. Dates are America/New_York.
 
 ## Public outputs
 
-- `data/scheduled.json`: official holiday suspension dates and reasons, grouped by date.
-- `data/status.json`: source health, schedule freshness, next scheduled date, and explicit emergency coverage state.
-- `DASHBOARD.md`: human-readable schedule summary.
+- `data/live.json`: canonical live snapshot: official daily statuses, suspensions, exception names, schedule discrepancies, coverage, and health.
+- `data/status.json`: compact summary for dashboards; daily status, next confirmed suspension, next annual scheduled suspension, source health and timestamps.
+- `data/scheduled.json`: annual official DOT schedule, grouped by date.
+- `DASHBOARD.md`: readable report.
 
-Consumers must check source health and timestamps. A scheduled suspension is not a complete daily parking status; absence of a holiday does not mean parking is in effect. Emergency coverage remains unverified in phase one. A failed refresh preserves the last successful schedule.
+### Consumer rules
 
-## Official sources
+Only treat live status as current if `health == "ok"`, the requested date is inside coverage, and `last_success_at` is sufficiently recent (suggested maximum age: 45 minutes). If missing, stale or failed, display unknown; `last_known` is historical context only. GitHub cron timing and official publication latency are not guaranteed.
+
+The live `suspensions` array contains only official `SUSPENDED` records. Types are `scheduled` (also listed by DOT), `unscheduled` (not in a fresh annual calendar), or `unclassified` (annual coverage unavailable). An unscheduled record is not automatically an emergency: read official details and exception name. A holiday and emergency can overlap. `conflicts` flags dates where the annual schedule and live API disagree. Do not infer cancellations merely from missing data or dates rolling out of coverage. Successful snapshots replace the covered window, reflecting official changes; Git history preserves versions, not a dedicated event log.
+
+## Sources
 
 - https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml
-- https://portal.311.nyc.gov/home-cal/
-- https://a858-nycnotify.nyc.gov/notifynyc/
+- https://api.nyc.gov/public/api/GetCalendar (subscription key required)
+- https://api-portal.nyc.gov/
+
+Live diagnostic validated regular parking, Sundays, holidays and historical January 26–27, 2026 snow suspensions. Real-time publication delay remains unverified.
 
 ## Development
 
-Run `python -m unittest discover -s tests` and `python scripts/collect.py`. Python 3.11+; standard library only. The scheduled workflow runs daily and may be triggered manually. Public data only; never commit credentials.
+Python 3.11+; standard library only. Run `python -m unittest discover -s tests -v`, `python scripts/collect.py`, and `python -m scripts.live`. Supply `NYC_311_API_KEY` privately via environment or GitHub Actions repository secret. Never commit credentials.
+
+GitHub Actions requests a refresh every 15 minutes, with DOT normally refreshed once per New York calendar day. Manual runs refresh both. Failed live requests publish unknown status and retain a labeled last-known snapshot. Actual run timing depends on GitHub.
