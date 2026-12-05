@@ -1,0 +1,67 @@
+name: Diagnose NYC311 ASP API
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/diagnose-311.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test official calendar API
+        env:
+          NYC_311_API_KEY: ${{ secrets.NYC_311_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta
+          from urllib.request import Request, build_opener, HTTPRedirectHandler
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          from zoneinfo import ZoneInfo
+
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          key = os.environ.get("NYC_311_API_KEY")
+          if not key:
+              raise SystemExit("Missing NYC_311_API_KEY repository secret")
+          today = datetime.now(ZoneInfo("America/New_York")).date()
+          ranges = [
+              ("current and upcoming", today.isoformat(), (today + timedelta(days=14)).isoformat()),
+              ("known snow suspension", "2026-01-26", "2026-01-27"),
+              ("known holiday", "2026-12-25", "2026-12-25")
+          ]
+          opener = build_opener(NoRedirect())
+          failed = False
+          for label, start, end in ranges:
+              print(f"=== {label}: {start} to {end} ===")
+              url = "https://api.nyc.gov/public/api/GetCalendar?" + urlencode({"fromdate": start, "todate": end})
+              req = Request(url, headers={"Ocp-Apim-Subscription-Key": key, "Accept": "application/json"})
+              try:
+                  with opener.open(req, timeout=30) as response:
+                      data = json.loads(response.read(2_000_000))
+                      print("HTTP", response.status)
+                  rows = []
+                  for day in data["days"]:
+                      for item in day["items"]:
+                          if item.get("type") == "Alternate Side Parking":
+                              rows.append({"date": day.get("today_id"),
+                                           **{field: item.get(field) for field in ("status", "details", "exceptionName")}})
+                  if not rows:
+                      raise ValueError("No ASP rows")
+                  print(json.dumps(rows, ensure_ascii=True, indent=2).replace(key, "[REDACTED]"))
+              except HTTPError as e:
+                  print("HTTP error:", e.code)
+                  failed = True
+              except Exception as e:
+                  print("Probe failed:", type(e).__name__)
+                  failed = True
+          if failed:
+              raise SystemExit("One or more diagnostic requests failed")
+          PY
