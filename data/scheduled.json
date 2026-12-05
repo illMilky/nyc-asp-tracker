@@ -1,0 +1,747 @@
+{
+  "schema_version": 1,
+  "timezone": "America/New_York",
+  "updated_at": "2026-12-05T02:55:45.736955+00:00",
+  "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml",
+  "years": [
+    2026,
+    2027
+  ],
+  "events": [
+    {
+      "date": "2026-01-01",
+      "type": "scheduled",
+      "reasons": [
+        "New Year's Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-01-06",
+      "type": "scheduled",
+      "reasons": [
+        "Three Kings' Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-01-19",
+      "type": "scheduled",
+      "reasons": [
+        "Martin Luther King, Jr.'s Birthday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-02-12",
+      "type": "scheduled",
+      "reasons": [
+        "Lincoln's Birthday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-02-16",
+      "type": "scheduled",
+      "reasons": [
+        "Lunar New Year's Eve",
+        "Washington's Birthday (Pres. Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-02-17",
+      "type": "scheduled",
+      "reasons": [
+        "Lunar New Year"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-02-18",
+      "type": "scheduled",
+      "reasons": [
+        "Ash Wednesday",
+        "Losar (Tibetan New Year)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-03-03",
+      "type": "scheduled",
+      "reasons": [
+        "Purim"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-03-20",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Fitr (Eid Al-Fitr)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-03-21",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Fitr (Eid Al-Fitr)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-04-02",
+      "type": "scheduled",
+      "reasons": [
+        "Holy Thursday",
+        "Passover"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-04-03",
+      "type": "scheduled",
+      "reasons": [
+        "Good Friday",
+        "Passover"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-04-08",
+      "type": "scheduled",
+      "reasons": [
+        "Passover (7th Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-04-09",
+      "type": "scheduled",
+      "reasons": [
+        "Holy Thursday (Orthodox)",
+        "Passover (8th Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-04-10",
+      "type": "scheduled",
+      "reasons": [
+        "Good Friday (Orthodox)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-05-14",
+      "type": "scheduled",
+      "reasons": [
+        "Solemnity of the Ascension"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-05-22",
+      "type": "scheduled",
+      "reasons": [
+        "Shavuoth (1st Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-05-23",
+      "type": "scheduled",
+      "reasons": [
+        "Shavuoth (2nd Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-05-25",
+      "type": "scheduled",
+      "reasons": [
+        "Memorial Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-05-27",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Adha (Eid Al-Adha)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-05-28",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Adha (Eid Al-Adha)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-06-19",
+      "type": "scheduled",
+      "reasons": [
+        "Juneteenth"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-07-03",
+      "type": "scheduled",
+      "reasons": [
+        "Independence Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-07-04",
+      "type": "scheduled",
+      "reasons": [
+        "Independence Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-07-23",
+      "type": "scheduled",
+      "reasons": [
+        "Tisha B'Av"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-08-15",
+      "type": "scheduled",
+      "reasons": [
+        "Feast of the Assumption"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "scheduled",
+      "reasons": [
+        "Labor Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-09-12",
+      "type": "scheduled",
+      "reasons": [
+        "Rosh Hashanah"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-09-13",
+      "type": "scheduled",
+      "reasons": [
+        "Rosh Hashanah"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-09-21",
+      "type": "scheduled",
+      "reasons": [
+        "Yom Kippur"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "scheduled",
+      "reasons": [
+        "Succoth (1st Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-09-27",
+      "type": "scheduled",
+      "reasons": [
+        "Succoth (2nd Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-10-03",
+      "type": "scheduled",
+      "reasons": [
+        "Shemini Atzereth"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-10-04",
+      "type": "scheduled",
+      "reasons": [
+        "Simchas Torah"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "scheduled",
+      "reasons": [
+        "Columbus Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-11-01",
+      "type": "scheduled",
+      "reasons": [
+        "All Saints' Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "scheduled",
+      "reasons": [
+        "Election Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-11-08",
+      "type": "scheduled",
+      "reasons": [
+        "Diwali"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "scheduled",
+      "reasons": [
+        "Veterans Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-11-26",
+      "type": "scheduled",
+      "reasons": [
+        "Thanksgiving Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "scheduled",
+      "reasons": [
+        "Immaculate Conception"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "scheduled",
+      "reasons": [
+        "Christmas Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "scheduled",
+      "reasons": [
+        "New Year's Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "scheduled",
+      "reasons": [
+        "Three Kings’ Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "scheduled",
+      "reasons": [
+        "Martin Luther King, Jr.’s Birthday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "scheduled",
+      "reasons": [
+        "Lunar New Year’s Eve"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-02-06",
+      "type": "scheduled",
+      "reasons": [
+        "Lunar New Year"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-02-07",
+      "type": "scheduled",
+      "reasons": [
+        "Losar (Tibetan New Year)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "scheduled",
+      "reasons": [
+        "Ash Wednesday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "scheduled",
+      "reasons": [
+        "Lincoln’s Birthday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "scheduled",
+      "reasons": [
+        "Washington’s Birthday (Pres. Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Fitr (Eid Al-Fitr)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Fitr (Eid Al-Fitr)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "scheduled",
+      "reasons": [
+        "Purim"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "scheduled",
+      "reasons": [
+        "Holy Thursday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-03-26",
+      "type": "scheduled",
+      "reasons": [
+        "Good Friday"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-03-28",
+      "type": "scheduled",
+      "reasons": [
+        "Easter"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "scheduled",
+      "reasons": [
+        "Passover"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "scheduled",
+      "reasons": [
+        "Passover"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-04-28",
+      "type": "scheduled",
+      "reasons": [
+        "Passover (7th Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "scheduled",
+      "reasons": [
+        "Holy Thursday (Orthodox)",
+        "Passover (8th Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "scheduled",
+      "reasons": [
+        "Good Friday (Orthodox)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-05-06",
+      "type": "scheduled",
+      "reasons": [
+        "Solemnity of the Ascension"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-05-16",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Adha (Eid Al-Adha)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-05-17",
+      "type": "scheduled",
+      "reasons": [
+        "Idul-Adha (Eid Al-Adha)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "scheduled",
+      "reasons": [
+        "Memorial Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "scheduled",
+      "reasons": [
+        "Shavuoth (1st Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-06-12",
+      "type": "scheduled",
+      "reasons": [
+        "Shavuoth (2nd Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "scheduled",
+      "reasons": [
+        "Juneteenth Observed"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-06-19",
+      "type": "scheduled",
+      "reasons": [
+        "Juneteenth"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-07-04",
+      "type": "scheduled",
+      "reasons": [
+        "Independence Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-07-05",
+      "type": "scheduled",
+      "reasons": [
+        "Independence Day Observed"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-08-12",
+      "type": "scheduled",
+      "reasons": [
+        "Tisha B'Av"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-08-15",
+      "type": "scheduled",
+      "reasons": [
+        "Feast of the Assumption"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-09-06",
+      "type": "scheduled",
+      "reasons": [
+        "Labor Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-02",
+      "type": "scheduled",
+      "reasons": [
+        "Rosh Hashanah (1st Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-03",
+      "type": "scheduled",
+      "reasons": [
+        "Rosh Hashanah (2nd Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-11",
+      "type": "scheduled",
+      "reasons": [
+        "Columbus Day",
+        "Yom Kippur"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-16",
+      "type": "scheduled",
+      "reasons": [
+        "Succoth (1st Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-17",
+      "type": "scheduled",
+      "reasons": [
+        "Succoth (2nd Day)"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-23",
+      "type": "scheduled",
+      "reasons": [
+        "Shemini Atzereth"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-24",
+      "type": "scheduled",
+      "reasons": [
+        "Simchas Torah"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-10-28",
+      "type": "scheduled",
+      "reasons": [
+        "Diwali"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-11-01",
+      "type": "scheduled",
+      "reasons": [
+        "All Saints' Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-11-02",
+      "type": "scheduled",
+      "reasons": [
+        "Election Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-11-11",
+      "type": "scheduled",
+      "reasons": [
+        "Veterans Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-11-25",
+      "type": "scheduled",
+      "reasons": [
+        "Thanksgiving Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-12-08",
+      "type": "scheduled",
+      "reasons": [
+        "Immaculate Conception"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-12-24",
+      "type": "scheduled",
+      "reasons": [
+        "Christmas Day Observed"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-12-25",
+      "type": "scheduled",
+      "reasons": [
+        "Christmas Day"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    },
+    {
+      "date": "2027-12-31",
+      "type": "scheduled",
+      "reasons": [
+        "New Year’s Day Observed"
+      ],
+      "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+    }
+  ]
+}

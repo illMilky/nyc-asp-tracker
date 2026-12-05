@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-05T02:55:45.736955+00:00",
+  "local_date": "2026-12-04",
+  "schedule_health": "ok",
+  "schedule_years": [
+    2026,
+    2027
+  ],
+  "next_scheduled_suspension": {
+    "date": "2026-12-08",
+    "type": "scheduled",
+    "reasons": [
+      "Immaculate Conception"
+    ],
+    "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
+  },
+  "emergency_coverage": "unverified",
+  "daily_asp_status": "unknown",
+  "nyc311_probe": {
+    "health": "reachable",
+    "source_url": "https://portal.311.nyc.gov/home-cal/",
+    "source_timestamp_raw": "12/5/2026 2:55:46 AM",
+    "raw_status": "",
+    "raw_message": "",
+    "interpreted": false
+  }
+}
