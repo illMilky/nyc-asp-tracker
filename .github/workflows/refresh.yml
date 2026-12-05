@@ -7,7 +7,7 @@ on:
       - 'tests/**'
       - '.github/workflows/refresh.yml'
   schedule:
-    - cron: '23 12 * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,14 +29,51 @@ jobs:
           python-version: '3.12'
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
-      - name: Refresh official data
-        run: python scripts/collect.py
+      - name: Refresh annual calendar once per New York day
+        id: dot
+        continue-on-error: true
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          ny = ZoneInfo("America/New_York")
+          today = datetime.now(ny).date()
+          try:
+              data = json.loads(Path("data/scheduled.json").read_text())
+              last = datetime.fromisoformat(data["updated_at"]).astimezone(ny).date()
+              fresh = last == today and today.year in data["years"]
+          except (OSError, ValueError, KeyError):
+              fresh = False
+          if not fresh or os.environ["EVENT_NAME"] == "workflow_dispatch":
+              subprocess.run(["python", "scripts/collect.py"], check=True)
+          else:
+              print("Annual calendar already refreshed today.")
+          PY
+      - name: Refresh NYC311 live suspension feed
+        env:
+          NYC_311_API_KEY: ${{ secrets.NYC_311_API_KEY }}
+        run: python -m scripts.live
       - name: Commit updated outputs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/scheduled.json data/status.json DASHBOARD.md
+          git add data/scheduled.json data/status.json data/live.json DASHBOARD.md
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh official ASP schedule"
+            git commit -m "Refresh official ASP data"
             git push
           fi
+      - name: Verify source health after publishing
+        env:
+          DOT_OUTCOME: ${{ steps.dot.outcome }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          live = json.loads(Path("data/live.json").read_text())
+          if live["health"] != "ok" or live["schedule_health"] != "ok" or os.environ["DOT_OUTCOME"] == "failure":
+              raise SystemExit("Source check failed; inspect public health and freshness fields.")
+          PY
