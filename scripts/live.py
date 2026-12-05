@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urlencode
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 
-from collect import ROOT, NY, DOT, write
+from scripts.collect import ROOT, NY, DOT, write
 
 API = "https://api.nyc.gov/public/api/GetCalendar"
 LOOKAHEAD = 14
@@ -57,7 +57,7 @@ def get_days(start, end):
     return parse_days(json.loads(raw), start, end)
 
 
-def reconcile(rows, schedule, today):
+def reconcile(rows, schedule):
     planned = {e["date"]: e for e in schedule.get("events", [])}
     years = set(schedule.get("years", []))
     confirmed, conflicts = [], []
@@ -105,7 +105,7 @@ def main():
             "schedule_health": schedule_health, "schedule_updated_at": schedule_stamp}
     try:
         rows = get_days(today, end)
-        events, conflicts = reconcile(rows, schedule if schedule_health == "ok" else {}, today)
+        events, conflicts = reconcile(rows, schedule if schedule_health == "ok" else {})
         live = {**base, "health": "ok", "last_success_at": stamp,
                 "days": rows, "suspensions": events, "conflicts": conflicts}
     except Exception as exc:
