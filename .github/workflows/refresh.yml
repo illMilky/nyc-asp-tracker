@@ -7,7 +7,9 @@ on:
       - 'tests/**'
       - '.github/workflows/refresh.yml'
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    # Stagger two schedules away from the top of the hour (10-minute total cadence).
+    - cron: '4,24,44 * * * *'
+    - cron: '14,34,54 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,6 +26,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -56,7 +60,14 @@ jobs:
       - name: Refresh NYC311 live suspension feed
         env:
           NYC_311_API_KEY: ${{ secrets.NYC_311_API_KEY }}
-        run: python -m scripts.live
+        run: |
+          for attempt in 1 2 3; do
+            python -m scripts.live
+            if python -c 'import json; raise SystemExit(json.load(open("data/live.json"))["health"] != "ok")'; then
+              break
+            fi
+            if [ "$attempt" -lt 3 ]; then sleep 10; fi
+          done
       - name: Commit updated outputs
         run: |
           git config user.name "github-actions[bot]"
