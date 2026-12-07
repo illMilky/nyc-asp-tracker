@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "checked_at": "2026-12-07T01:50:59.835224+00:00",
+  "checked_at": "2026-12-07T01:52:31.493642+00:00",
   "local_date": "2026-12-06",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar",
   "coverage_start": "2026-12-06",
@@ -9,7 +9,7 @@
   "schedule_health": "ok",
   "schedule_updated_at": "2026-12-06T12:32:41.776377+00:00",
   "health": "ok",
-  "last_success_at": "2026-12-07T01:50:59.835224+00:00",
+  "last_success_at": "2026-12-07T01:52:31.493642+00:00",
   "days": [
     {
       "date": "2026-12-06",
