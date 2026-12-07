@@ -1,23 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "checked_at": "2026-12-07T01:52:31.493642+00:00",
-  "local_date": "2026-12-06",
+  "checked_at": "2026-12-07T10:46:31.088734+00:00",
+  "local_date": "2026-12-07",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar",
-  "coverage_start": "2026-12-06",
-  "coverage_end": "2026-12-20",
+  "coverage_start": "2026-12-07",
+  "coverage_end": "2026-12-21",
   "schedule_health": "ok",
-  "schedule_updated_at": "2026-12-06T12:32:41.776377+00:00",
+  "schedule_updated_at": "2026-12-07T10:46:30.395735+00:00",
   "health": "ok",
-  "last_success_at": "2026-12-07T01:52:31.493642+00:00",
+  "last_success_at": "2026-12-07T10:46:31.088734+00:00",
   "days": [
-    {
-      "date": "2026-12-06",
-      "status": "not_in_effect",
-      "details": "Alternate side parking and meters are not in effect on Sundays.",
-      "exception_name": null,
-      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
-    },
     {
       "date": "2026-12-07",
       "status": "in_effect",
@@ -113,6 +106,13 @@
       "date": "2026-12-20",
       "status": "not_in_effect",
       "details": "Alternate side parking and meters are not in effect on Sundays.",
+      "exception_name": null,
+      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
+    },
+    {
+      "date": "2026-12-21",
+      "status": "in_effect",
+      "details": "Alternate side parking and meters are in effect.",
       "exception_name": null,
       "source_url": "https://api.nyc.gov/public/api/GetCalendar"
     }
