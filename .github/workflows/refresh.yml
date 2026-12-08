@@ -7,9 +7,8 @@ on:
       - 'tests/**'
       - '.github/workflows/refresh.yml'
   schedule:
-    # Stagger two schedules away from the top of the hour (10-minute total cadence).
-    - cron: '4,24,44 * * * *'
-    - cron: '14,34,54 * * * *'
+    # Request a refresh every 10 minutes, offset from common cron boundaries.
+    - cron: '7,17,27,37,47,57 * * * *'
   workflow_dispatch:
 
 permissions:
