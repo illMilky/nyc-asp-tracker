@@ -1,23 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "checked_at": "2026-12-08T21:40:25.765276+00:00",
-  "local_date": "2026-12-08",
+  "checked_at": "2026-12-09T06:11:17.561570+00:00",
+  "local_date": "2026-12-09",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar",
-  "coverage_start": "2026-12-08",
-  "coverage_end": "2026-12-22",
+  "coverage_start": "2026-12-09",
+  "coverage_end": "2026-12-23",
   "schedule_health": "ok",
-  "schedule_updated_at": "2026-12-08T10:54:17.429574+00:00",
+  "schedule_updated_at": "2026-12-09T06:11:16.866185+00:00",
   "health": "ok",
-  "last_success_at": "2026-12-08T21:40:25.765276+00:00",
+  "last_success_at": "2026-12-09T06:11:17.561570+00:00",
   "days": [
-    {
-      "date": "2026-12-08",
-      "status": "suspended",
-      "details": "Alternate side parking is suspended for Immaculate Conception. Meters are in effect.",
-      "exception_name": "Immaculate Conception 2026",
-      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
-    },
     {
       "date": "2026-12-09",
       "status": "in_effect",
@@ -115,20 +108,15 @@
       "details": "Alternate side parking and meters are in effect.",
       "exception_name": null,
       "source_url": "https://api.nyc.gov/public/api/GetCalendar"
-    }
-  ],
-  "suspensions": [
+    },
     {
-      "date": "2026-12-08",
-      "status": "suspended",
-      "details": "Alternate side parking is suspended for Immaculate Conception. Meters are in effect.",
-      "exception_name": "Immaculate Conception 2026",
-      "source_url": "https://api.nyc.gov/public/api/GetCalendar",
-      "type": "scheduled",
-      "scheduled_reasons": [
-        "Immaculate Conception"
-      ]
+      "date": "2026-12-23",
+      "status": "in_effect",
+      "details": "Alternate side parking and meters are in effect.",
+      "exception_name": null,
+      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
     }
   ],
+  "suspensions": [],
   "conflicts": []
 }
