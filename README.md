@@ -34,4 +34,4 @@ Live diagnostic validated regular parking, Sundays, holidays and historical Janu
 
 Python 3.11+; standard library only. Run `python -m unittest discover -s tests -v`, `python scripts/collect.py`, and `python -m scripts.live`. Supply `NYC_311_API_KEY` privately via environment or GitHub Actions repository secret. Never commit credentials.
 
-GitHub Actions requests a refresh every 15 minutes, with DOT normally refreshed once per New York calendar day. Manual runs refresh both. Failed live requests publish unknown status and retain a labeled last-known snapshot. Actual run timing depends on GitHub.
+GitHub Actions requests a refresh every 10 minutes via two staggered schedules, with DOT normally refreshed once per New York calendar day. Scheduled execution is best-effort, not a guarantee; consumers must check the published live timestamp rather than the requested interval. Manual runs refresh both. Failed live requests publish unknown status and retain a labeled last-known snapshot. Actual run timing depends on GitHub.

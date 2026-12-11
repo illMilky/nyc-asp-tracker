@@ -7,8 +7,10 @@ on:
       - 'tests/**'
       - '.github/workflows/refresh.yml'
   schedule:
-    # Request a refresh every 10 minutes, offset from common cron boundaries.
-    - cron: '7,17,27,37,47,57 * * * *'
+    # Stagger two independent schedule expressions away from common cron boundaries.
+    # Together these request a refresh every ten minutes; GitHub delivery is best-effort.
+    - cron: '4,24,44 * * * *'
+    - cron: '14,34,54 * * * *'
   workflow_dispatch:
 
 permissions:
