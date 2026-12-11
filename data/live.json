@@ -1,23 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "checked_at": "2026-12-11T02:48:30.746357+00:00",
-  "local_date": "2026-12-10",
+  "checked_at": "2026-12-11T17:30:46.008105+00:00",
+  "local_date": "2026-12-11",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar",
-  "coverage_start": "2026-12-10",
-  "coverage_end": "2026-12-24",
+  "coverage_start": "2026-12-11",
+  "coverage_end": "2026-12-25",
   "schedule_health": "ok",
-  "schedule_updated_at": "2026-12-10T09:25:03.865595+00:00",
+  "schedule_updated_at": "2026-12-11T17:30:45.219669+00:00",
   "health": "ok",
-  "last_success_at": "2026-12-11T02:48:30.746357+00:00",
+  "last_success_at": "2026-12-11T17:30:46.008105+00:00",
   "days": [
-    {
-      "date": "2026-12-10",
-      "status": "in_effect",
-      "details": "Alternate side parking and meters are in effect.",
-      "exception_name": null,
-      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
-    },
     {
       "date": "2026-12-11",
       "status": "in_effect",
@@ -115,8 +108,27 @@
       "details": "Alternate side parking and meters are in effect.",
       "exception_name": null,
       "source_url": "https://api.nyc.gov/public/api/GetCalendar"
+    },
+    {
+      "date": "2026-12-25",
+      "status": "suspended",
+      "details": "Alternate side parking and meters are suspended for Christmas Day.",
+      "exception_name": "Christmas Day 2026",
+      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
     }
   ],
-  "suspensions": [],
+  "suspensions": [
+    {
+      "date": "2026-12-25",
+      "status": "suspended",
+      "details": "Alternate side parking and meters are suspended for Christmas Day.",
+      "exception_name": "Christmas Day 2026",
+      "source_url": "https://api.nyc.gov/public/api/GetCalendar",
+      "type": "scheduled",
+      "scheduled_reasons": [
+        "Christmas Day"
+      ]
+    }
+  ],
   "conflicts": []
 }

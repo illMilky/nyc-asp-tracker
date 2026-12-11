@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T02:48:30.746357+00:00",
-  "local_date": "2026-12-10",
+  "checked_at": "2026-12-11T17:30:46.008105+00:00",
+  "local_date": "2026-12-11",
   "schedule_health": "ok",
   "schedule_years": [
     2026,
     2027
   ],
-  "schedule_updated_at": "2026-12-10T09:25:03.865595+00:00",
+  "schedule_updated_at": "2026-12-11T17:30:45.219669+00:00",
   "next_scheduled_suspension": {
     "date": "2026-12-25",
     "type": "scheduled",
@@ -19,8 +19,18 @@
   "emergency_coverage": "api_available",
   "daily_asp_status": "in_effect",
   "live_health": "ok",
-  "live_last_success_at": "2026-12-11T02:48:30.746357+00:00",
-  "next_confirmed_suspension": null,
-  "coverage_end": "2026-12-24",
+  "live_last_success_at": "2026-12-11T17:30:46.008105+00:00",
+  "next_confirmed_suspension": {
+    "date": "2026-12-25",
+    "status": "suspended",
+    "details": "Alternate side parking and meters are suspended for Christmas Day.",
+    "exception_name": "Christmas Day 2026",
+    "source_url": "https://api.nyc.gov/public/api/GetCalendar",
+    "type": "scheduled",
+    "scheduled_reasons": [
+      "Christmas Day"
+    ]
+  },
+  "coverage_end": "2026-12-25",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar"
 }
