@@ -1,23 +1,16 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "checked_at": "2026-12-19T02:21:28.214421+00:00",
-  "local_date": "2026-12-18",
+  "checked_at": "2026-12-19T07:01:30.836859+00:00",
+  "local_date": "2026-12-19",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar",
-  "coverage_start": "2026-12-18",
-  "coverage_end": "2027-01-01",
+  "coverage_start": "2026-12-19",
+  "coverage_end": "2027-01-02",
   "schedule_health": "ok",
-  "schedule_updated_at": "2026-12-18T07:19:43.749723+00:00",
+  "schedule_updated_at": "2026-12-19T07:01:30.450717+00:00",
   "health": "ok",
-  "last_success_at": "2026-12-19T02:21:28.214421+00:00",
+  "last_success_at": "2026-12-19T07:01:30.836859+00:00",
   "days": [
-    {
-      "date": "2026-12-18",
-      "status": "in_effect",
-      "details": "Alternate side parking and meters are in effect.",
-      "exception_name": null,
-      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
-    },
     {
       "date": "2026-12-19",
       "status": "in_effect",
@@ -114,6 +107,13 @@
       "status": "suspended",
       "details": "Alternate side parking and meters are suspended for New Year's Day.",
       "exception_name": "New Year's Day 2027",
+      "source_url": "https://api.nyc.gov/public/api/GetCalendar"
+    },
+    {
+      "date": "2027-01-02",
+      "status": "in_effect",
+      "details": "Alternate side parking and meters are in effect.",
+      "exception_name": null,
       "source_url": "https://api.nyc.gov/public/api/GetCalendar"
     }
   ],
