@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T04:45:21.221969+00:00",
-  "local_date": "2026-12-19",
+  "checked_at": "2026-12-20T08:36:19.451446+00:00",
+  "local_date": "2026-12-20",
   "schedule_health": "ok",
   "schedule_years": [
     2026,
     2027
   ],
-  "schedule_updated_at": "2026-12-19T07:01:30.450717+00:00",
+  "schedule_updated_at": "2026-12-20T08:36:19.099833+00:00",
   "next_scheduled_suspension": {
     "date": "2026-12-25",
     "type": "scheduled",
@@ -17,9 +17,9 @@
     "source_url": "https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml"
   },
   "emergency_coverage": "api_available",
-  "daily_asp_status": "in_effect",
+  "daily_asp_status": "not_in_effect",
   "live_health": "ok",
-  "live_last_success_at": "2026-12-20T04:45:21.221969+00:00",
+  "live_last_success_at": "2026-12-20T08:36:19.451446+00:00",
   "next_confirmed_suspension": {
     "date": "2026-12-25",
     "status": "suspended",
@@ -31,6 +31,6 @@
       "Christmas Day"
     ]
   },
-  "coverage_end": "2027-01-02",
+  "coverage_end": "2027-01-03",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar"
 }
