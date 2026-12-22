@@ -1,6 +1,6 @@
 # NYC ASP Tracker
 
-Checked: 2026-12-21T23:45:36.218857+00:00
+Checked: 2026-12-22T01:38:20.852021+00:00
 
 **NYC311 live source: ok** | DOT calendar: ok
 
