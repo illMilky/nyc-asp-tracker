@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T04:22:11.799304+00:00",
-  "local_date": "2026-12-21",
+  "checked_at": "2026-12-22T07:56:31.339294+00:00",
+  "local_date": "2026-12-22",
   "schedule_health": "ok",
   "schedule_years": [
     2026,
     2027
   ],
-  "schedule_updated_at": "2026-12-21T16:18:17.470307+00:00",
+  "schedule_updated_at": "2026-12-22T07:56:30.951184+00:00",
   "next_scheduled_suspension": {
     "date": "2026-12-25",
     "type": "scheduled",
@@ -19,7 +19,7 @@
   "emergency_coverage": "api_available",
   "daily_asp_status": "in_effect",
   "live_health": "ok",
-  "live_last_success_at": "2026-12-22T04:22:11.799304+00:00",
+  "live_last_success_at": "2026-12-22T07:56:31.339294+00:00",
   "next_confirmed_suspension": {
     "date": "2026-12-25",
     "status": "suspended",
@@ -31,6 +31,6 @@
       "Christmas Day"
     ]
   },
-  "coverage_end": "2027-01-04",
+  "coverage_end": "2027-01-05",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar"
 }
