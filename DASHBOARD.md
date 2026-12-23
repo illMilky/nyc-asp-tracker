@@ -1,20 +1,14 @@
 # NYC ASP Tracker
 
-Checked: 2026-12-23T20:33:42.050599+00:00
+Checked: 2026-12-23T22:19:15.397960+00:00
 
-**NYC311 live source: ok** | DOT calendar: ok
+**NYC311 live source: error** | DOT calendar: ok
 
 API coverage: 2026-12-23 through 2027-01-06 (inclusive).
 
 Regular Sundays are not suspension alerts. Newly announced changes may take time to appear.
 
-## Confirmed suspensions (NYC311)
-
-| Date | Type | Official details |
-| --- | --- | --- |
-| 2026-12-25 | scheduled | Alternate side parking and meters are suspended for Christmas Day. |
-| 2027-01-01 | scheduled | Alternate side parking and meters are suspended for New Year's Day. |
-| 2027-01-06 | scheduled | Alternate side parking is suspended for Three Kings' Day. Meters are in effect. |
+**Live status unknown. Do not infer that ASP is in effect.**
 
 ## Upcoming DOT scheduled dates (annual calendar)
 
