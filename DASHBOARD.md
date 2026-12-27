@@ -1,10 +1,10 @@
 # NYC ASP Tracker
 
-Checked: 2026-12-27T01:58:33.726796+00:00
+Checked: 2026-12-27T08:31:14.221716+00:00
 
 **NYC311 live source: ok** | DOT calendar: ok
 
-API coverage: 2026-12-26 through 2027-01-09 (inclusive).
+API coverage: 2026-12-27 through 2027-01-10 (inclusive).
 
 Regular Sundays are not suspension alerts. Newly announced changes may take time to appear.
 
