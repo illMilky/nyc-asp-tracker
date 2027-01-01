@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T15:10:24.027503+00:00",
+  "checked_at": "2027-01-01T20:34:04.857003+00:00",
   "local_date": "2027-01-01",
   "schedule_health": "ok",
   "schedule_years": [
@@ -18,7 +18,7 @@
   "emergency_coverage": "api_available",
   "daily_asp_status": "suspended",
   "live_health": "ok",
-  "live_last_success_at": "2027-01-01T15:10:24.027503+00:00",
+  "live_last_success_at": "2027-01-01T20:34:04.857003+00:00",
   "next_confirmed_suspension": {
     "date": "2027-01-01",
     "status": "suspended",
