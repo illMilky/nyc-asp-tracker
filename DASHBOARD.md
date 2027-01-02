@@ -1,10 +1,10 @@
 # NYC ASP Tracker
 
-Checked: 2027-01-02T02:14:21.199552+00:00
+Checked: 2027-01-02T08:20:20.956875+00:00
 
 **NYC311 live source: ok** | DOT calendar: ok
 
-API coverage: 2027-01-01 through 2027-01-15 (inclusive).
+API coverage: 2027-01-02 through 2027-01-16 (inclusive).
 
 Regular Sundays are not suspension alerts. Newly announced changes may take time to appear.
 
@@ -12,14 +12,12 @@ Regular Sundays are not suspension alerts. Newly announced changes may take time
 
 | Date | Type | Official details |
 | --- | --- | --- |
-| 2027-01-01 | scheduled | Alternate side parking and meters are suspended for New Year's Day. |
 | 2027-01-06 | scheduled | Alternate side parking is suspended for Three Kings' Day. Meters are in effect. |
 
 ## Upcoming DOT scheduled dates (annual calendar)
 
 | Date | Reason |
 | --- | --- |
-| 2027-01-01 | New Year's Day |
 | 2027-01-06 | Three Kings’ Day |
 | 2027-01-18 | Martin Luther King, Jr.’s Birthday |
 | 2027-02-05 | Lunar New Year’s Eve |
@@ -39,5 +37,6 @@ Regular Sundays are not suspension alerts. Newly announced changes may take time
 | 2027-04-28 | Passover (7th Day) |
 | 2027-04-29 | Holy Thursday (Orthodox), Passover (8th Day) |
 | 2027-04-30 | Good Friday (Orthodox) |
+| 2027-05-06 | Solemnity of the Ascension |
 
 [NYC DOT](https://www.nyc.gov/html/dot/html/motorist/alternate-side-parking.shtml) · [NYC311](https://portal.311.nyc.gov/article/?kanumber=KA-01011)
