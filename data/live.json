@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "checked_at": "2027-01-02T08:20:20.956875+00:00",
+  "checked_at": "2027-01-02T09:21:09.418146+00:00",
   "local_date": "2027-01-02",
   "source_url": "https://api.nyc.gov/public/api/GetCalendar",
   "coverage_start": "2027-01-02",
@@ -9,7 +9,7 @@
   "schedule_health": "ok",
   "schedule_updated_at": "2027-01-02T08:20:20.144529+00:00",
   "health": "ok",
-  "last_success_at": "2027-01-02T08:20:20.956875+00:00",
+  "last_success_at": "2027-01-02T09:21:09.418146+00:00",
   "days": [
     {
       "date": "2027-01-02",
